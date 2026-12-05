@@ -15,6 +15,7 @@ Stig Hendrik Dreyer ist unabhängiger Berater für digitale Vertriebsinfrastrukt
 - [CRM-Adoption-Check: Wird euer CRM wirklich genutzt?](https://vertriebsprozesse-digitalisieren.de/werkzeugkasten/crm-adoption-check/): 15 Fragen, 3 Minuten: Finde heraus, ob euer CRM ein Datenfriedhof, halb genutzt oder wirklich im Alltag verankert ist, inklusive der zwei nächsten Schritte.
 - [KI-Use-Case-Canvas für den Vertrieb: Vorlage zum Ausfüllen](https://vertriebsprozesse-digitalisieren.de/werkzeugkasten/ki-use-case-canvas/): Eine Vertriebsaufgabe, die KI übernehmen soll, auf einer Seite planen: Auslöser, Daten, Freigabe, Risiken. Mit drei Beispielen, als PDF speicherbar.
 - [Wert-Rechner: Was Automatisierung und KI deinem Vertrieb bringen](https://vertriebsprozesse-digitalisieren.de/werkzeugkasten/wert-rechner/): Kostenloser Rechner: Wie viele Stunden und Euro spart dein Vertriebsteam, wenn KI und Automatisierung Routineaufgaben übernehmen? Drei Fälle, mit Amortisation.
+- [Auftragsbestätigung Vorlage: kostenlos ausfüllen und als PDF speichern](https://vertriebsprozesse-digitalisieren.de/werkzeugkasten/auftragsbestaetigung-vorlage/): Kostenlose Vorlage für die Auftragsbestätigung: ausfüllen, Positionen eintragen, als PDF speichern oder als E-Mail-Text kopieren. Mit Muster zum Download.
 
 ## Blog
 - [Blog: CRM, CPQ & Auftragsmanagement](https://vertriebsprozesse-digitalisieren.de/blog/): Praxisnahe Beiträge zu CRM, Angebotsprozessen (CPQ) und Auftragsmanagement – konkrete Workflows und Automatisierungen, die du direkt umsetzen kannst.

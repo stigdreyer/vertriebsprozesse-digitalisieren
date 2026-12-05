@@ -145,6 +145,35 @@ Die Stufen „Niedrig“, „Mittel“ und „Hoch“ stehen für 1, 3 und 6 Stu
 
 
 
+## Auftragsbestätigung Vorlage: kostenlos ausfüllen und als PDF speichern
+
+ Schreib direkt in die markierten Felder. Alles bleibt in deinem Browser, nichts wird verschickt. Zum Speichern im Druckdialog „Als PDF speichern“ wählen, gedruckt wird nur das Dokument. Lieber von Hand ausfüllen? Leeres Muster als PDF
+Das Dokument hat Briefbreite: zum Ausfüllen seitlich wischen →
+Absenderdaten in diesem Browser merken Leeren · Nr. Datum Ihre Bestellung vom Ihre Bestell-Nr. Unser Angebot Angebot vom Auftragsbestätigung Guten Tag ,
+vielen Dank für Ihren Auftrag. Wir bestätigen Ihre Bestellung auf Grundlage unseres oben genannten Angebots wie folgt:
+Pos.LeistungMengeEinzelpreis €GesamtEntfernen × × × Summe netto zzgl. 19 %7 %0 % USt. Gesamt brutto + Position hinzufügen Bei 0 % gehört der Grund in die Rechnung, z. B. „Steuerfreie innergemeinschaftliche Lieferung“. Du kannst ihn unten unter „Weitere Hinweise“ schon nennen.
+Lieferung / Leistung Zahlung Abweichungen von Ihrer Bestellung:
+Bitte bestätigen Sie uns diese Änderungen kurz. Ohne Ihre Zustimmung gelten sie nicht.
+Bitte prüfen Sie die Angaben und geben Sie uns innerhalb von drei Werktagen Bescheid, falls etwas nicht stimmt. Es gelten die im Angebot vereinbarten Bedingungen. Dies ist keine Rechnung.
+Ihre Ansprechperson: Mit freundlichen Grüßen
+[Firma]
+[Firma] · [Anschrift] · · USt-IdNr. Als PDF speichern Als E-Mail-Text kopieren Fünf typische Fehler bei der Auftragsbestätigung Die Vorlage nimmt dir das Layout ab. Die meisten Probleme entstehen aber nicht im Dokument, sondern im Ablauf drumherum:
+01Abweichungen still bestätigenBestätigst du einen anderen Preis, eine andere Menge oder einen anderen Termin, als bestellt wurde, ist das rechtlich keine Annahme, sondern ein neues Angebot (§ 150 Abs. 2 BGB). Steht die Änderung nur im PDF, fällt sie oft erst bei der Rechnung auf. Deshalb hat die Vorlage ein eigenes Feld dafür.
+Automatisch: Die Bestätigung geht nur nach einem Klick auf „Angebot annehmen“ automatisch raus. Antworten mit Änderungswünschen prüft vorher jemand.
+02Preise und Mengen abtippenFast alle Daten der Auftragsbestätigung stehen schon im angenommenen Angebot. Wer sie von Hand überträgt, baut Tippfehler ein, die später als Abweichung gelten.
+Automatisch: Positionen, Mengen und Preise kommen direkt aus dem angenommenen Angebot.
+03Zu spät antwortenSchließt erst deine Bestätigung den Vertrag, kann eine verspätete Antwort als neues Angebot gelten (§ 150 Abs. 1 BGB). Am besten geht sie am selben oder nächsten Werktag raus.
+Automatisch: Die Bestätigung geht direkt nach der Annahme raus, auch abends und am Wochenende.
+04Den Bezug vergessenOhne Angebots- und Bestellnummer ist später unklar, welche Fassung gilt. Und ohne den Satz „Dies ist keine Rechnung“ wird die Bestätigung manchmal gebucht oder bezahlt.
+Automatisch: Nummer, Angebotsbezug und Hinweis stehen immer drin, weil die Bestätigung aus dem Angebot entsteht.
+05Die Bestätigung bleibt im PostfachDas CRM weiß nichts vom Auftrag, die Kund:in fragt beim Vertrieb nach dem Stand, und Lieferung oder Projektstart erfahren per weitergeleiteter Mail davon.
+Automatisch: Das PDF landet beim Kunden-Datensatz im CRM, und für Lieferung oder Projektstart wird eine Aufgabe angelegt.
+Von Hand oder automatisch aus dem Angebot Für die ersten Aufträge reicht die Vorlage. Sobald Auftragsbestätigungen regelmäßig rausgehen, lohnt der automatische Weg, und dafür brauchst du in der Regel kein ERP. So sieht er aus, ohne dass jemand etwas abtippt:
+1Angebot angenommenKund:in klickt auf „Annehmen“ 2Bestätigung erzeugtaus den Angebotsdaten, mit eigener Nummer 3Versendet und abgelegtMail an die Kund:in, PDF im CRM 4Übergabe angelegtAufgabe für Lieferung oder Projektstart Wie dieser Ablauf ohne ERP aussieht, beschreibt der Beitrag Auftragsbestätigung: Inhalt, Muster und Versand ohne ERP. Die Umsetzung in deinen bestehenden Werkzeugen ist Teil der Leistung Auftragsmanagement automatisieren.
+Kein Rechtsrat: Die Vorlage deckt den Normalfall im B2B ab. Bei 0 % Umsatzsteuer, etwa bei Lieferungen ins EU-Ausland, gehört ein Steuerhinweis in die Rechnung. Du kannst ihn hier schon unter „Weitere Hinweise“ nennen.
+
+
+
 
 ## Was spart KI im Vertrieb an Zeit? Studien und was davon ankommt
 
@@ -278,7 +307,8 @@ Ist eine Auftragsbestätigung eine Rechnung? Nein, solange sie nicht wie eine Ab
 Daraus folgen drei praktische Punkte:
 Keine Pflichtangaben nach § 14 UStG. Die Pflichtangaben in § 14 Abs. 4 UStG gelten für Rechnungen. Wie auf jedem Geschäftsbrief gehören aber Firma, Rechtsform, Ort der Niederlassung, Registergericht und Registernummer dazu (§ 37a HGB), bei der GmbH zusätzlich alle Geschäftsführer:innen (§ 35a GmbHG). Kein E-Rechnungsformat nötig. § 14 Abs. 1 UStG definiert die E-Rechnung als Rechnung in einem strukturierten elektronischen Format. Solange deine Auftragsbestätigung keine Rechnung ist, kannst du sie weiter als PDF verschicken. Vorsicht mit Steuerausweis und Zahlungsaufforderung. Liest sich die Auftragsbestätigung wie eine Abrechnung, etwa mit gesondert ausgewiesener Umsatzsteuer und Zahlungsaufforderung, kann sie als Rechnung gelten. Folgt dann noch eine echte Rechnung, kann die doppelt ausgewiesene Steuer nach § 14c UStG geschuldet sein. Am sichersten nennst du in der Auftragsbestätigung nur Nettopreise. Der Satz &ldquo;Dies ist keine Rechnung&rdquo; hilft zusätzlich. Allein schützt er nicht, denn nach § 14 Abs. 1 UStG kommt es nicht auf die Bezeichnung an. Die genaue Gestaltung stimmst du am besten mit deiner Steuerberatung ab. Wie die Rechnung danach automatisch entsteht und wann die E-Rechnungspflicht für dich gilt, steht im Beitrag zum Zahlungslink im Angebot.
 Was gehört in eine Auftragsbestätigung? Vorlage und Muster Gesetzlich nur die Geschäftsbriefangaben, praktisch alles, was später zu Streit führen könnte. Diese Punkte gehören in jede Vorlage für die Auftragsbestätigung:
-Absender: Firma, Rechtsform, Sitz, Registergericht und -nummer, bei der GmbH die Geschäftsführung Beteiligte: Name und Anschrift beider Seiten, Kundennummer, Ansprechperson Bezug: Auftragsnummer, Datum der Bestellung, Nummer des zugrunde liegenden Angebots Leistung: Produkte oder Leistungen mit Menge, Einzel- und Gesamtpreis, netto Termine: Liefertermin oder Leistungszeitraum, bei Projekten der Starttermin Konditionen: Zahlungsziel, Versand- und Verpackungskosten, ggf. Höhe und Fälligkeit einer Anzahlung (die Anzahlungsrechnung stellst du separat) Rechtliches: Verweis auf die im Angebot vereinbarten AGB, Hinweis &ldquo;Dies ist keine Rechnung&rdquo; So kannst du die Begleitmail zur Auftragsbestätigung schreiben, in Sie-Form wie im B2B üblich:
+Absender: Firma, Rechtsform, Sitz, Registergericht und -nummer, bei der GmbH die Geschäftsführung Beteiligte: Name und Anschrift beider Seiten, Kundennummer, Ansprechperson Bezug: Auftragsnummer, Datum der Bestellung, Nummer des zugrunde liegenden Angebots Leistung: Produkte oder Leistungen mit Menge, Einzel- und Gesamtpreis, netto Termine: Liefertermin oder Leistungszeitraum, bei Projekten der Starttermin Konditionen: Zahlungsziel, Versand- und Verpackungskosten, ggf. Höhe und Fälligkeit einer Anzahlung (die Anzahlungsrechnung stellst du separat) Rechtliches: Verweis auf die im Angebot vereinbarten AGB, Hinweis &ldquo;Dies ist keine Rechnung&rdquo; Alle Punkte als Formular zum Ausfüllen, mit Positionen, Umsatzsteuer und PDF-Export: die kostenlose Auftragsbestätigung-Vorlage im Werkzeugkasten.
+So kannst du die Begleitmail zur Auftragsbestätigung schreiben, in Sie-Form wie im B2B üblich:
 Betreff: Auftragsbestätigung Nr. AB-2026-118 zu Ihrer Bestellung vom 14. Oktober
 Guten Tag Herr Albers,
 vielen Dank für Ihren Auftrag. Hiermit bestätigen wir Ihre Bestellung vom 14. Oktober 2026 auf Grundlage unseres Angebots Nr. 2026-097 zu den dort genannten Preisen und Bedingungen. Alle Positionen finden Sie in der angehängten Auftragsbestätigung.
