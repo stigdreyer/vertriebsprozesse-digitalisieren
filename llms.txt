@@ -19,6 +19,7 @@ Stig Hendrik Dreyer ist unabhängiger Berater für digitale Vertriebsinfrastrukt
 
 ## Blog
 - [Blog: CRM, CPQ & Auftragsmanagement](https://vertriebsprozesse-digitalisieren.de/blog/): Praxisnahe Beiträge zu CRM, Angebotsprozessen (CPQ) und Auftragsmanagement – konkrete Workflows und Automatisierungen, die du direkt umsetzen kannst.
+- [n8n vs. Make: Welches Tool passt zu deinem Vertrieb?](https://vertriebsprozesse-digitalisieren.de/blog/n8n-vs-make/): n8n oder Make für den Vertrieb: Kosten an einem typischen Lead-Ablauf gerechnet, Datenschutz und KI-Datenweg, Fehlerbehandlung und n8n self-hosted.
 - [Was spart KI im Vertrieb an Zeit? Studien und was davon ankommt](https://vertriebsprozesse-digitalisieren.de/blog/ki-im-vertrieb-zeitersparnis/): Was Studien zur Zeitersparnis durch KI im Vertrieb messen, was nur Erwartung ist und wie du daraus eine Spanne für dein Team ableitest. Mit neun Aufgaben.
 - [Besuchsbericht: Vorlage und automatisch per Sprachnotiz](https://vertriebsprozesse-digitalisieren.de/blog/besuchsbericht-vorlage-sprachnotiz/): Was in einen Besuchsbericht gehört, eine Vorlage mit Beispiel und wie er per Sprachnotiz automatisch im CRM landet, inklusive DSGVO und Betriebsrat.
 - [Lieferantenselbstauskunft: Inhalt, Vorlage und richtig ausfüllen](https://vertriebsprozesse-digitalisieren.de/blog/lieferantenselbstauskunft/): Was eine Lieferantenselbstauskunft abfragt, warum Kund:innen sie verlangen, welche Fragen du ablehnen darfst und wie du sie mit einer Vorlage schnell ausfüllst.
